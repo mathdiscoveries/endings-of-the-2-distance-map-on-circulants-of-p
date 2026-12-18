@@ -23,7 +23,7 @@ Standalone Lean 4 + Mathlib (`v4.35.0`) formalization classifying all eventual d
 - `PrimeEndings/Defs.lean` — Specification definitions verbatim as in `Challenge.lean`.
 - `PrimeEndings/Proof.lean` — Complete unconditional proof including self-contained proofs of the finite Kneser sumset inequality (`OddCirculant.kneser`), sumset-atom rigidity (`OddCirculant.Atoms.structure_of_self`), weight monotonicity, the three-step growth lemma, and the labelled count bijection (sharing the Kneser/2-atom/radius foundation with the sibling formalization `odd-metamour-periods-of-circulant-graphs-cycles` / `OddCirculant`, whose `p = 11` period-5 result is specialized in `PrimeEndings.exception` as the sharpness witness forcing `p ≥ 13`).
 - `PrimeEndings/Sanity.lean` — Affirmative and negative definition checks for all ten specification symbols, canonical hypothesis-satisfiability witnesses for every binder-bearing compared theorem (`ends_mutual_nonvacuous`, `trichotomy_nonvacuous`, `labelled_count_nonvacuous`), and a concrete check for `exception`.
-- `PrimeEndings/Verify.lean` — `#print axioms` audit covering the 252 explicitly listed public declarations of `PrimeEndings`.
+- `PrimeEndings/Verify.lean` — `#print axioms` audit covering the 252 explicitly listed public theorems of `PrimeEndings/Proof.lean` (excluding the 37 public definitions and structures in `PrimeEndings/Defs.lean` and `PrimeEndings/Proof.lean`, as well as `PrimeEndings/Sanity.lean`).
 - `PrimeEndings/BARRIERS.md` — Formalization scope and boundaries.
 
 ## Prior Work and Related Work
@@ -50,7 +50,7 @@ In an environment where the Palomar `comparator` Lake tool for `leanprover/lean4
 lake comparator --inadvisably-no-sandbox --config comparator.json
 ```
 
-Axiom verification (`PrimeEndings/Verify.lean`) and definition/hypothesis checks (`PrimeEndings/Sanity.lean`) confirm zero `sorry` outside `Challenge.lean`, zero `native_decide`, and standard Lean 4 axioms only across the 252 explicitly listed declarations of `PrimeEndings` (excluding the 28 theorems plus 1 local instance — 29 kernel-audited entries — in `PrimeEndings/Sanity.lean`).
+Axiom verification (`PrimeEndings/Verify.lean`) and definition/hypothesis checks (`PrimeEndings/Sanity.lean`) confirm zero `sorry` outside `Challenge.lean`, zero `native_decide`, and standard Lean 4 axioms only across the 252 explicitly listed public theorems of `PrimeEndings/Proof.lean` (excluding the 37 public definitions and structures in `PrimeEndings/Defs.lean` and `PrimeEndings/Proof.lean`, as well as the 28 theorems plus 1 local instance — 29 kernel-audited entries — in `PrimeEndings/Sanity.lean`).
 
 ## License
 

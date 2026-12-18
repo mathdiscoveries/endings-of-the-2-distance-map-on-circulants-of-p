@@ -229,9 +229,10 @@ fidelity:
     source formalization identically (Iff.rfl). Orbits, counts (p - 1), and
     periods use graph equality on the fixed labelled vertex set ZMod p. All 4
     of 4 compared theorems (4 of 4 main results, 4 of 4 abstract claims) and
-    all 10 of 10 specification definitions are exact in Lean 4 with zero
-    external hypotheses and zero unformalized main claims
-    (PrimeEndings/fidelity.json).
+    all 10 specification definitions (8 exact and 2 domain-qualified on Valid S
+    and odd prime p, all 10 exact under the compared theorem hypotheses) are
+    verified in Lean 4 with zero external hypotheses and zero unformalized main
+    claims (PrimeEndings/fidelity.json).
 
 review:
   status: agent-reviewed
@@ -240,8 +241,11 @@ review:
   notes: >-
     Mechanically checked in the Lean 4.35.0 kernel via lake build on
     Solution.lean, PrimeEndings, PrimeEndings/Sanity.lean, and
-    PrimeEndings/Verify.lean (252 explicitly listed public declarations, zero
-    sorry outside Challenge.lean, zero native_decide, standard axioms only),
+    PrimeEndings/Verify.lean (252 explicitly listed public theorems of
+    PrimeEndings/Proof.lean, excluding the 37 public definitions and structures
+    in PrimeEndings/Defs.lean and PrimeEndings/Proof.lean as well as
+    PrimeEndings/Sanity.lean; zero sorry outside Challenge.lean, zero
+    native_decide, standard axioms only),
     and PrimeEndings/Sanity.lean (3 hypothesis-satisfiability witnesses, 12
     affirmative checks, 13 negative checks, plus 1 local instance; 29
     kernel-audited entries). Independent Palomar Comparator verification and
