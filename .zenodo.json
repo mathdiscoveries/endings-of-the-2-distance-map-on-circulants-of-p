@@ -1,0 +1,74 @@
+{
+  "title": "Endings of the 2-Distance Map on Circulants of Prime Order",
+  "upload_type": "software",
+  "description": "Standalone Lean 4 + Mathlib (v4.35.0) formalization classifying all eventual orbits of the iterated metamour (2-distance) graph operator on labelled circulant graphs of prime order p >= 13. Across 4 compared theorems (PrimeEndings.ends_mutual, PrimeEndings.trichotomy, PrimeEndings.labelled_count, and PrimeEndings.exception, backed by 252 explicitly listed public theorems including self-contained proofs of the finite Kneser theorem and sumset-atom structure), Solution.lean and the PrimeEndings library prove that the orbit hits the empty graph iff S is empty or full; reaches a generating opposite-pair doubling cycle iff S or its nonzero complement is a pair {a, -a} (exactly p - 1 labelled starting graphs); and otherwise reaches a complementary diameter-2 oscillating pair within 3 * (p / 2 - weight S) + 2 steps, while at p = 11 the squared cycle {1, -1, 2, -2} has minimal period 5, using zero sorry outside Challenge.lean (which intentionally holds the Palomar Comparator sorry placeholders), zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/endings-of-the-2-distance-map-on-circulants-of-p",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "circulant graphs",
+    "2-distance graph",
+    "metamour graph",
+    "Kneser theorem",
+    "additive combinatorics",
+    "math.CO",
+    "math.DS",
+    "MSC 2020: 05C76",
+    "MSC 2020: 05C25",
+    "MSC 2020: 11B13"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/endings-of-the-2-distance-map-on-circulants-of-p",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24453773",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2409.02306",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1303.3539",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF01174162",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.dam.2022.09.020",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4153/CMB-2016-071-6",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5802/aif.2404",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.7151/dmgt.1125",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

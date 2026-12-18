@@ -1,0 +1,226 @@
+{
+  "schema_version": 2,
+  "target": "PrimeEndings",
+  "spec_module": "Challenge",
+  "spec_sha256": "992ac9359ff3e729b31c207d862a926268781b8a83a94a1a202ebcbbb51e11ae",
+  "sources_sha256": "40f05e320fed387a2c891dd7f1d4d33cb10689807317009423fdccc8b58eea23",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "pure-math",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "scope": {
+    "axiom_reports": 252,
+    "specification_definitions": 10,
+    "compared_theorems": 4,
+    "supporting": 248,
+    "claims_total": 4,
+    "claims_exact_in_lean": 4,
+    "note": "Verify.lean: 252 #print axioms queries = 4 compared theorems + 248 supporting public theorems/lemmas; none of the 10 specification definitions appears in Verify.lean.",
+    "summary": "4/4 claims exact in Lean (trichotomy, ends_mutual, labelled_count, exception); 0 blocking reds."
+  },
+  "claims": [
+    {
+      "claim_id": "C01",
+      "id": "C01",
+      "lean_theorem": "PrimeEndings.trichotomy",
+      "lean_statement_sha256": "e3e04b29bd7c8480262ca4aa54ae6c74dc560779b2d5e6a037707f93acc5808c",
+      "informal_statement": "* The orbit hits the empty graph exactly when S is empty or contains every nonzero residue. * It reaches a cycle with steps {a, −a} for some a ≠ 0 exactly when S or its complement among the nonzero residues is such a pair. From index 0 or 1 onward the steps are {2^k a, −2^k a} for integers k ≥ 0. * Otherwise the orbit reaches two distinct complementary circulants of diameter two, each mapping to the other. If w is the smaller of the degree and the number of missing neighbours at a vertex, the first member of such a pair occurs by index 3(⌊p/2⌋ − w) + 2.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PrimeEndings.Sanity.trichotomy_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C02",
+      "id": "C02",
+      "lean_theorem": "PrimeEndings.ends_mutual",
+      "lean_statement_sha256": "36f0d996e0279c9aa471d08c3bcdf6c504a2e46f00f5c92a20e30bc4ad7d4685",
+      "informal_statement": "Otherwise the orbit reaches two distinct complementary circulants of diameter two, each mapping to the other. If w is the smaller of the degree and the number of missing neighbours at a vertex, the first member of such a pair occurs by index 3(⌊p/2⌋ − w) + 2.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PrimeEndings.Sanity.ends_mutual_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C03",
+      "id": "C03",
+      "lean_theorem": "PrimeEndings.labelled_count",
+      "lean_statement_sha256": "1d88bf4715bd489dd4bf3be9fc246386b126698f04a022e5dc122025f737506a",
+      "informal_statement": "Precisely p − 1 labelled circulant starting graphs on Z/pZ with a valid symmetric connection set S ⊆ Z/pZ \\ {0} reach such a cycle.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PrimeEndings.Sanity.labelled_count_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C04",
+      "id": "C04",
+      "lean_theorem": "PrimeEndings.exception",
+      "lean_statement_sha256": "d6a0adad3d554daca5bb51ca25dd3557382716e9be41b4f5a490dc1093c02c30",
+      "informal_statement": "At p = 11 the labelled circulant with steps {1, −1, 2, −2} has least period five.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "OddCirculant.Sym",
+      "kind": "shadows_library_name",
+      "justification": "The short name Sym coincides with Mathlib's Sym (symmetric powers), but the declaration lives in namespace OddCirculant and is always referenced as OddCirculant.Sym (Valid unfolds to OddCirculant.Sym S in the kernel packet). Its body ∀ x ∈ A, −x ∈ A is the intended negation-symmetry; no statement resolves to Mathlib Sym."
+    },
+    {
+      "declaration": "PrimeEndings.ends_mutual",
+      "kind": "division_operator",
+      "justification": "Line 93 `p / 2` is ℕ floor division, which is exactly the ⌊p/2⌋ of the informal bound 3(⌊p/2⌋ − w) + 2; for odd prime p it equals (p − 1)/2, so there is no rounding mismatch."
+    },
+    {
+      "declaration": "PrimeEndings.ends_mutual",
+      "kind": "nat_truncating_sub",
+      "justification": "`p / 2 - weight S` is ℕ subtraction; for any S, weight S = min(#S, #other S) ≤ ⌊p/2⌋ (#S + #other S ∈ {p − 1, p}), so it never truncates; under Valid S the sum is p − 1 and weight ≤ (p − 1)/2 = p/2. Checked over all valid S at p = 13, 17, 19."
+    },
+    {
+      "declaration": "PrimeEndings.labelled_count",
+      "kind": "nat_truncating_sub",
+      "justification": "Line 112 `#B = p - 1` is ℕ subtraction with hypothesis 13 ≤ p, so p − 1 ≥ 12 and no truncation occurs; it matches the informal \"Precisely p − 1\"."
+    },
+    {
+      "declaration": "PrimeEndings.trichotomy",
+      "kind": "division_operator",
+      "justification": "Line 104 `p / 2` in conjunct (iv) is ℕ floor division = ⌊p/2⌋ as in the informal bound; identical to the ends_mutual occurrence."
+    },
+    {
+      "declaration": "PrimeEndings.trichotomy",
+      "kind": "nat_truncating_sub",
+      "justification": "Conjunct (iv) `p / 2 - weight S` under Valid S: weight S ≤ (p − 1)/2 = p/2, so no truncation; same argument as ends_mutual."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "OddCirculant.Sym",
+      "canonical_reference": "A subset A of an additive abelian group is symmetric (inverse-closed) when −x ∈ A for every x ∈ A.",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Allows 0 ∈ A and A = ∅; 0 is excluded separately by Valid. Sanity: {1,−1} symmetric, {1} not (ZMod 13).",
+      "discipline": "pure-math"
+    },
+    {
+      "decl": "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph",
+      "canonical_reference": "The exact-distance-2 graph (2-distance graph) of a simple graph G: same vertex set, x and y adjacent iff their graph distance in G is exactly 2; vertices in different components (infinite distance) are not adjacent.",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "fromRel adds x ≠ y and symmetrises; edist x x = 0 and edist is symmetric, so this is exactly d(x,y) = 2. Independent BFS at p = 5: M(C5) has 0~2 and not 0~1, matching Sanity.",
+      "discipline": "pure-math"
+    },
+    {
+      "decl": "PrimeEndings.Valid",
+      "canonical_reference": "A connection set of an undirected Cayley graph on Z/pZ: S ⊆ Z/pZ \\ {0} with S = −S.",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "0 ∉ S ∧ ∀ x ∈ S, −x ∈ S, which is equivalent to S = −S for finite sets. Matches \"symmetric subset S of the nonzero residues\". Sanity rejects {0} and {1}.",
+      "discipline": "pure-math"
+    },
+    {
+      "decl": "PrimeEndings.other",
+      "canonical_reference": "The complement of S among the nonzero residues, (Z/pZ \\ {0}) \\ S; for valid S, the Cayley graph on it is the complement graph of Cay(Z/pZ, S).",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "univ \\ insert 0 S; 0 is never in other S, whether or not 0 ∈ S. other ∅ = Z/pZ \\ {0}.",
+      "discipline": "pure-math"
+    },
+    {
+      "decl": "PrimeEndings.weight",
+      "canonical_reference": "The smaller of the vertex degree and the number of missing neighbours (p − 1 − degree) of the circulant graph Cay(Z/pZ, S); combinatorially min(|S|, |(Z/pZ \\ {0}) \\ S|).",
+      "fidelity": "qualified",
+      "restrictions": [
+        "min(#S, #other S) equals min(deg, p − 1 − deg) of graph S for every valid S (0 ∉ S, S = −S); for non-valid S the two can differ (S = {1} mod 13: weight 1, degree form 2; S = {0} mod 13: weight 1, degree form 0) and can also coincide (S = {1,2,3,4} mod 13: both 4), so validity is sufficient, not necessary, for equality. Every theorem using weight assumes Valid S."
+      ],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "restriction_excerpts": [
+        "equals min of degree and missing-neighbour count when `Valid S`",
+        "(v : Valid S)"
+      ],
+      "notes": "Census over all 8192 subsets of ZMod 13: equality in all 64 valid S, and also in 474 non-valid S; inequality only for non-valid S (7654). Sanity: weight {±1,±2} = 4 at p = 13, weight ∅ = 0.",
+      "discipline": "pure-math"
+    },
+    {
+      "decl": "PrimeEndings.Pair",
+      "canonical_reference": "S is a single opposite pair {a, −a} with a ≠ 0; for an odd prime p, Cay(Z/pZ, {a, −a}) is a Hamiltonian p-cycle.",
+      "fidelity": "qualified",
+      "restrictions": [
+        "The p-cycle reading holds only for odd prime p: at p = 2, {1, −1} = {1} and Cay(Z/2Z, {1}) is K_2, not a cycle; all theorems assume 13 ≤ p."
+      ],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "restriction_excerpts": [
+        "generating a `p`-cycle for odd prime `p`",
+        "(hp : 13 ≤ p)"
+      ],
+      "notes": "Definition itself (∃ a ≠ 0, S = {a, −a}) is exact for every p; only the cycle gloss needs p odd. BFS: for all a ≠ 0 and p ∈ {3,5,7,11,13,17,19}, graph {a,−a} is connected and 2-regular; at p = 2 it has the single edge (0,1).",
+      "discipline": "pure-math"
+    },
+    {
+      "decl": "PrimeEndings.graph",
+      "canonical_reference": "The Cayley (circulant) graph Cay(Z/pZ, S): x ~ y iff x ≠ y and x − y ∈ S ∪ (−S).",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Mathlib circulantGraph = fromRel (x − y ∈ S), which symmetrises and drops loops; for valid S this is the standard undirected Cayley graph with degree #S.",
+      "discipline": "pure-math"
+    },
+    {
+      "decl": "PrimeEndings.ReachesEmpty",
+      "canonical_reference": "Some iterate (index ≥ 0) of the distance-2 map applied to Cay(Z/pZ, S) is the edgeless graph on Z/pZ.",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Index 0 allowed, matching \"the orbit hits the empty graph\".",
+      "discipline": "pure-math"
+    },
+    {
+      "decl": "PrimeEndings.ReachesCycle",
+      "canonical_reference": "Some iterate of the distance-2 map applied to Cay(Z/pZ, S) equals the labelled cycle Cay(Z/pZ, {a, −a}) for some a ≠ 0.",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Labelled equality; since every iterate is a circulant on Z/pZ and a connected 2-regular circulant has connection set {a,−a}, labelled and up-to-isomorphism readings coincide. \"Cycle\" means the graph, not a periodic orbit.",
+      "discipline": "pure-math"
+    },
+    {
+      "decl": "PrimeEndings.Doubles",
+      "canonical_reference": "From index j ∈ {0, 1} onward the orbit is Cay(Z/pZ, {2^k a, −2^k a}) at index j + k for every k ≥ 0, for some a ≠ 0.",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "j ≤ 1 is part of the informal claim (\"From index 0 or 1 onward\"), not an added restriction. BFS confirms Doubles for every cycle-reaching valid S at p = 13, 17, 19.",
+      "discipline": "pure-math"
+    }
+  ]
+}

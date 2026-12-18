@@ -1,0 +1,149 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "OddCirculant.Sym",
+      "type": "{G : Type u_1} → [AddCommGroup G] → Finset G → Prop",
+      "value": "fun {G : Type u_1} [AddCommGroup G] (A : Finset G) => ∀ x ∈ A, -x ∈ A"
+    },
+    {
+      "equations": [
+        {
+          "name": "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph.eq_1",
+          "statement": "∀ {V : Type u_1} (G : SimpleGraph V), OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph G = SimpleGraph.fromRel fun (x y : V) => G.edist x y = 2"
+        }
+      ],
+      "kind": "def",
+      "name": "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph",
+      "type": "{V : Type u_1} → SimpleGraph V → SimpleGraph V",
+      "value": "fun {V : Type u_1} (G : SimpleGraph V) => SimpleGraph.fromRel fun (x y : V) => G.edist x y = 2"
+    },
+    {
+      "kind": "def",
+      "name": "PrimeEndings.Doubles",
+      "type": "{p : ℕ} → [Fact (Nat.Prime p)] → Finset (ZMod p) → Prop",
+      "value": "fun {p : ℕ} [Fact (Nat.Prime p)] (S : Finset (ZMod p)) =>\n  ∃ (j : ℕ) (a : ZMod p),\n    j ≤ 1 ∧\n      a ≠ 0 ∧\n        ∀ (k : ℕ),\n          OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph^[k + j] (PrimeEndings.graph S) =\n            PrimeEndings.graph {2 ^ k * a, -(2 ^ k * a)}"
+    },
+    {
+      "kind": "def",
+      "name": "PrimeEndings.Pair",
+      "type": "{p : ℕ} → [Fact (Nat.Prime p)] → Finset (ZMod p) → Prop",
+      "value": "fun {p : ℕ} [Fact (Nat.Prime p)] (S : Finset (ZMod p)) => ∃ (a : ZMod p), a ≠ 0 ∧ S = {a, -a}"
+    },
+    {
+      "kind": "def",
+      "name": "PrimeEndings.ReachesCycle",
+      "type": "{p : ℕ} → [Fact (Nat.Prime p)] → Finset (ZMod p) → Prop",
+      "value": "fun {p : ℕ} [Fact (Nat.Prime p)] (S : Finset (ZMod p)) =>\n  ∃ (j : ℕ) (a : ZMod p),\n    a ≠ 0 ∧\n      OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph^[j] (PrimeEndings.graph S) = PrimeEndings.graph {a, -a}"
+    },
+    {
+      "kind": "def",
+      "name": "PrimeEndings.ReachesEmpty",
+      "type": "{p : ℕ} → [Fact (Nat.Prime p)] → Finset (ZMod p) → Prop",
+      "value": "fun {p : ℕ} [Fact (Nat.Prime p)] (S : Finset (ZMod p)) =>\n  ∃ (j : ℕ), OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph^[j] (PrimeEndings.graph S) = ⊥"
+    },
+    {
+      "kind": "def",
+      "name": "PrimeEndings.Valid",
+      "type": "{p : ℕ} → [Fact (Nat.Prime p)] → Finset (ZMod p) → Prop",
+      "value": "fun {p : ℕ} [Fact (Nat.Prime p)] (S : Finset (ZMod p)) => 0 ∉ S ∧ OddCirculant.Sym S"
+    },
+    {
+      "kind": "def",
+      "name": "PrimeEndings.graph",
+      "type": "{p : ℕ} → [Fact (Nat.Prime p)] → Finset (ZMod p) → SimpleGraph (ZMod p)",
+      "value": "fun {p : ℕ} [Fact (Nat.Prime p)] (S : Finset (ZMod p)) => SimpleGraph.circulantGraph ↑S",
+      "value_typed": "fun {p : ℕ} [Fact (Nat.Prime p)] (S : Finset (ZMod p)) => SimpleGraph.circulantGraph (↑S : Set (ZMod p))"
+    },
+    {
+      "equations": [
+        {
+          "name": "PrimeEndings.other.eq_1",
+          "statement": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] (S : Finset (ZMod p)), PrimeEndings.other S = Finset.univ \\ insert 0 S"
+        }
+      ],
+      "kind": "def",
+      "name": "PrimeEndings.other",
+      "type": "{p : ℕ} → [Fact (Nat.Prime p)] → Finset (ZMod p) → Finset (ZMod p)",
+      "value": "fun {p : ℕ} [Fact (Nat.Prime p)] (S : Finset (ZMod p)) => Finset.univ \\ insert 0 S"
+    },
+    {
+      "kind": "def",
+      "name": "PrimeEndings.weight",
+      "type": "{p : ℕ} → [Fact (Nat.Prime p)] → Finset (ZMod p) → ℕ",
+      "value": "fun {p : ℕ} [Fact (Nat.Prime p)] (S : Finset (ZMod p)) => min S.card (PrimeEndings.other S).card"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "OddCirculant.Sym",
+      "details": [
+        "Sym"
+      ],
+      "kind": "shadows_library_name"
+    },
+    {
+      "declaration": "PrimeEndings.ends_mutual",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PrimeEndings.ends_mutual",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "PrimeEndings.labelled_count",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "PrimeEndings.trichotomy",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PrimeEndings.trichotomy",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "PrimeEndings.ends_mutual",
+      "statement": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {S : Finset (ZMod p)}, 13 ≤ p → PrimeEndings.Valid S → 2 < PrimeEndings.weight S → ∃ j ≤ 3 * (p / 2 - PrimeEndings.weight S) + 2, ∃ (G : SimpleGraph (ZMod p)), OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph^[j] (PrimeEndings.graph S) = G ∧ G ≠ Gᶜ ∧ G.ediam = 2 ∧ Gᶜ.ediam = 2 ∧ OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph G = Gᶜ ∧ OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph Gᶜ = G",
+      "statement_sha256": "36f0d996e0279c9aa471d08c3bcdf6c504a2e46f00f5c92a20e30bc4ad7d4685"
+    },
+    {
+      "name": "PrimeEndings.exception",
+      "statement": "Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph (SimpleGraph.circulantGraph ↑{1, -1, 2, -2}) = 5",
+      "statement_sha256": "d6a0adad3d554daca5bb51ca25dd3557382716e9be41b4f5a490dc1093c02c30",
+      "statement_typed": "Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph (SimpleGraph.circulantGraph (↑{1, -1, 2, -2} : Set (ZMod 11))) = 5"
+    },
+    {
+      "name": "PrimeEndings.labelled_count",
+      "statement": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)], 13 ≤ p → ∃ (B : Finset (SimpleGraph (ZMod p))), B.card = p - 1 ∧ ∀ (G : SimpleGraph (ZMod p)), G ∈ B ↔ ∃ (S : Finset (ZMod p)), PrimeEndings.Valid S ∧ PrimeEndings.ReachesCycle S ∧ PrimeEndings.graph S = G",
+      "statement_sha256": "1d88bf4715bd489dd4bf3be9fc246386b126698f04a022e5dc122025f737506a"
+    },
+    {
+      "name": "PrimeEndings.trichotomy",
+      "statement": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {S : Finset (ZMod p)}, 13 ≤ p → PrimeEndings.Valid S → (PrimeEndings.ReachesEmpty S ↔ S = ∅ ∨ S = PrimeEndings.other ∅) ∧ (PrimeEndings.ReachesCycle S ↔ PrimeEndings.Pair S ∨ PrimeEndings.Pair (PrimeEndings.other S)) ∧ (PrimeEndings.ReachesCycle S → PrimeEndings.Doubles S) ∧ (¬PrimeEndings.ReachesEmpty S → ¬PrimeEndings.ReachesCycle S → ∃ j ≤ 3 * (p / 2 - PrimeEndings.weight S) + 2, ∃ (G : SimpleGraph (ZMod p)), OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph^[j] (PrimeEndings.graph S) = G ∧ G ≠ Gᶜ ∧ G.ediam = 2 ∧ Gᶜ.ediam = 2 ∧ OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph G = Gᶜ ∧ OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph Gᶜ = G)",
+      "statement_sha256": "e3e04b29bd7c8480262ca4aa54ae6c74dc560779b2d5e6a037707f93acc5808c"
+    }
+  ]
+}

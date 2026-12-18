@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
+title: "Endings of the 2-Distance Map on Circulants of Prime Order"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: "Apache-2.0"
+abstract: >-
+  Standalone Lean 4 + Mathlib (v4.35.0) formalization classifying all eventual
+  dynamical endings of the iterated metamour (2-distance) graph operator on
+  labelled circulant graphs of prime order p >= 13, with transient upper bound
+  3 * (p / 2 - weight S) + 2, exact labelled count p - 1 for the cycle basin,
+  and the period-5 exception Cay(ZMod 11, {1, -1, 2, -2}) at p = 11. Across 4
+  compared theorems backed by 252 explicitly listed public theorems,
+  Solution.lean and the PrimeEndings library compile with zero sorry outside
+  Challenge.lean, zero native_decide, and standard axioms {propext,
+  Classical.choice, Quot.sound} only. Generated and checked by AI systems. No
+  human mathematician has yet refereed the proof.

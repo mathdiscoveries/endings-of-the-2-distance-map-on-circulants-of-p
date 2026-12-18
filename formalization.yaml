@@ -1,0 +1,279 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Endings of the 2-Distance Map on Circulants of Prime Order"
+  description: >-
+    Standalone Lean 4 + Mathlib (v4.35.0) formalization classifying all
+    eventual orbits of the iterated 2-distance (metamour) graph operator on
+    labelled circulant graphs of prime order p >= 13. Across 4 compared
+    theorems (PrimeEndings.ends_mutual, PrimeEndings.trichotomy,
+    PrimeEndings.labelled_count, and PrimeEndings.exception, backed by 252
+    explicitly listed public theorems including self-contained proofs of the
+    finite Kneser theorem and sumset-atom rigidity), this formalization proves
+    that the orbit hits the empty graph iff S is empty or full; reaches a
+    generating opposite-pair doubling cycle iff S or its nonzero complement is
+    a pair {a, -a} (exactly p - 1 labelled starting graphs); and otherwise
+    reaches a complementary diameter-2 oscillating pair within
+    3 * (p / 2 - weight S) + 2 steps, while at p = 11 the squared cycle
+    {1, -1, 2, -2} has minimal period 5. Proved library modules use zero sorry,
+    zero native_decide, and standard axioms only. Generated and checked by AI
+    systems. No human mathematician has yet refereed the proof.
+    https://mathdiscoveries.org/results/endings-of-the-2-distance-map-on-circulants-of-p
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.DS"]
+  msc2020: ["05C76", "05C25", "11B13"]
+
+sources:
+  - title: "Endings of the 2-Distance Map on Circulants of Prime Order"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/endings-of-the-2-distance-map-on-circulants-of-p"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/endings-of-the-2-distance-map-on-circulants-of-p"
+    relationship: other
+    author_endorsement: participated
+    note: >-
+      Archive record for this standalone Lean 4 + Mathlib (v4.35.0)
+      formalization proving PrimeEndings.ends_mutual, PrimeEndings.trichotomy,
+      PrimeEndings.labelled_count, and PrimeEndings.exception unconditionally
+      in Solution.lean and audited library modules (zero sorry in Solution.lean
+      and the PrimeEndings library, zero native_decide, standard axioms only;
+      Challenge.lean intentionally holds Palomar Comparator sorry placeholders).
+      Shares the self-contained Kneser/2-atom/radius foundation in Proof.lean
+      with the sibling formalization odd-metamour-periods-of-circulant-graphs-cycles
+      (OddCirculant), whose p = 11 period-5 result is specialized in
+      PrimeEndings.exception as the sharpness witness forcing p >= 13 for the
+      prime-order trichotomy (no external publication order is implied between
+      these companion formalizations). Generated and checked by AI systems. No
+      human mathematician has yet refereed the proof.
+  - title: "Finiteness at each odd metamour period"
+    authors:
+      - "Myeongjin Kang"
+    id: "https://doi.org/10.5281/zenodo.24453773"
+    type: paper
+    location: "Zenodo (2026-11-22), doi:10.5281/zenodo.24453773"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Read in full on 2026-12-15 (paper PDF sha256 e631c98a, proof-sources zip
+      sha256 e9c76a4a): shows (§2) that a diameter-2 graph in the image of M
+      alternates with its complement (using this to exclude such phases from
+      nontrivial odd returns) and bounds the order of connected graphs
+      returning to the same labelled graph after an odd number k of metamour
+      steps, giving finitely many isomorphism classes at each odd period; the
+      prime-order circulant basin partition and the time to reach these phases
+      are separate questions.
+  - title: "Limits and Periodicity of Metamour 2-Distance Graphs"
+    authors:
+      - "William Q. Erickson"
+      - "Daniel Herden"
+      - "Jonathan Meddaugh"
+      - "Mark R. Sepanski"
+      - "M. Minyard"
+      - "K. Rosengartner"
+    id: "https://arxiv.org/abs/2409.02306"
+    type: paper
+    location: "arXiv:2409.02306 (2024)"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Read in full: introduces the metamour (2-distance) graph iteration
+      framework, defines the signed doubling order mu(n) for odd cycles (Def.
+      5.1, Thm. 5.2), characterizes complementary diameter-2 period-2 pairs,
+      classifies connected period-3 graphs (Thm. 7.5), and conjectures
+      finiteness at each odd metamour period (Conj. 7.7); does not prove an
+      endings theorem or transient bound for prime-order circulants.
+  - title: "A short proof of Kneser's addition theorem for abelian groups"
+    authors:
+      - "Matt DeVos"
+    id: "https://arxiv.org/abs/1303.3539"
+    type: paper
+    location: "arXiv:1303.3539 (2013)"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Read in full: short intersection-union proof adapted for the
+      self-contained finite Kneser sumset-inequality formalization
+      OddCirculant.kneser inside PrimeEndings/Proof.lean.
+  - title: "Abschätzung der asymptotischen Dichte von Summenmengen"
+    authors:
+      - "Martin Kneser"
+    id: "https://doi.org/10.1007/BF01174162"
+    type: paper
+    location: "Math. Z. 58 (1953), 459-484, doi:10.1007/BF01174162"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Original source of Kneser's addition theorem for abelian groups (general
+      historical attribution; OddCirculant.kneser is proved self-contained
+      inside the Lean library).
+  - title: "A characterization of graphs with regular distance-2 graphs"
+    authors:
+      - "Elisabeth Gaar"
+      - "Daniel Krenn"
+    id: "https://doi.org/10.1016/j.dam.2022.09.020"
+    type: paper
+    location: "Discrete Appl. Math. 324 (2023), 181-218, doi:10.1016/j.dam.2022.09.020"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Background reference introducing the metamour graph terminology for the
+      2-distance graph and studying graphs with regular 2-distance graphs.
+  - title: "Self 2-distance graphs"
+    authors:
+      - "A. Azimi"
+      - "M. Farrokhi Derakhshandeh Ghouchan"
+    id: "https://doi.org/10.4153/CMB-2016-071-6"
+    type: paper
+    location: "Canad. Math. Bull. 60 (2017), no. 1, 26-42, doi:10.4153/CMB-2016-071-6"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Background reference on self 2-distance graphs (graphs isomorphic to
+      their own 2-distance graph).
+  - title: "Some additive applications of the isoperimetric approach"
+    authors:
+      - "Yahya Ould Hamidoune"
+    id: "https://doi.org/10.5802/aif.2404"
+    type: paper
+    location: "Ann. Inst. Fourier (Grenoble) 58 (2008), no. 6, 2007-2036, doi:10.5802/aif.2404"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      zbMATH record consulted: source of the §8 isoperimetric 2-atom method
+      followed in the self-contained finite-group 2-atom development
+      OddCirculant.Atoms.structure_of_self inside PrimeEndings/Proof.lean
+      (distinct from a classical Vosper's theorem route).
+  - title: "A note on periodicity of the 2-distance operator"
+    authors:
+      - "Bohdan Zelinka"
+    id: "https://doi.org/10.7151/dmgt.1125"
+    type: paper
+    location: "Discuss. Math. Graph Theory 20 (2000), no. 2, 267-269, doi:10.7151/dmgt.1125"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Background reference initiating periodicity questions for the 2-distance
+      graph operator and noting period-2 complementary diameter-2 graphs.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Unconditionally proves all 4 compared theorems in standalone pure-kernel
+    Lean 4 + Mathlib (v4.35.0): PrimeEndings.ends_mutual,
+    PrimeEndings.trichotomy, PrimeEndings.labelled_count, and
+    PrimeEndings.exception, backed by 252 explicitly listed public theorems
+    audited via #print axioms in PrimeEndings/Verify.lean. Shares the
+    self-contained Kneser/2-atom/radius foundation in Proof.lean with the
+    sibling formalization odd-metamour-periods-of-circulant-graphs-cycles
+    (OddCirculant), and specializes its p = 11 period-5 result in
+    PrimeEndings.exception as the sharpness witness forcing p >= 13 for the
+    prime-order trichotomy (no external publication order is implied between
+    these companion formalizations). Zero sorry in Solution.lean and the
+    PrimeEndings library outside Challenge.lean (Challenge.lean intentionally
+    holds the Palomar Comparator sorry placeholders), zero native_decide, and
+    standard axioms [propext, Classical.choice, Quot.sound] only. Composite
+    orders and primes p <= 11 lie outside the prime trichotomy statement (at
+    p = 11, only the single graph in exception is stated); the transient bound
+    3 * (p / 2 - weight S) + 2 is an upper bound.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      framework: "AI systems operated by the author"
+      models: []
+      tool_setup: >-
+        Role split: the human maintainer operated the workflow
+        and curated the repository without manually authoring or refereeing
+        proofs; autonomous AI systems handled mathematical proof discovery,
+        Lean 4 proof construction, standalone Lean 4.35.0 packaging, and
+        automated statement-fidelity assessment (specific AI model names and
+        versions are unrecorded in this manifest where models is empty);
+        mechanical proof checking was performed by the Lean 4.35.0 kernel via
+        lake build on Solution.lean, PrimeEndings, PrimeEndings/Sanity.lean,
+        and PrimeEndings/Verify.lean (Challenge.lean intentionally holds the
+        Palomar Comparator sorry placeholders), while independent Palomar
+        Comparator verification and automated editorial review take place in
+        the Palomar submission pipeline after submission.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud VM"
+  spend_usd: "not tracked"
+  notes: >-
+    Generated and checked by AI systems. Role split: the human maintainer
+    operated the workflow and curated the repository without manually authoring
+    or refereeing proofs; autonomous AI systems handled proof discovery,
+    standalone Lean 4 formalization, and automated statement-fidelity
+    assessment (specific AI model identities are unrecorded in this manifest);
+    the Lean 4.35.0 kernel mechanically checked all proofs and axioms in
+    Solution.lean and the PrimeEndings library outside Challenge.lean. No human
+    mathematician has yet refereed the proof.
+
+fidelity:
+  divergences: >-
+    None on the 4 compared theorems; all ten specification definitions
+    (metamourGraph, OddCirculant.Sym, Valid, other, weight, Pair, graph,
+    ReachesEmpty, ReachesCycle, Doubles) and theorem statements preserve the
+    source formalization identically (Iff.rfl). Orbits, counts (p - 1), and
+    periods use graph equality on the fixed labelled vertex set ZMod p. All 4
+    of 4 compared theorems (4 of 4 main results, 4 of 4 abstract claims) and
+    all 10 of 10 specification definitions are exact in Lean 4 with zero
+    external hypotheses and zero unformalized main claims
+    (PrimeEndings/fidelity.json).
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: >-
+    Mechanically checked in the Lean 4.35.0 kernel via lake build on
+    Solution.lean, PrimeEndings, PrimeEndings/Sanity.lean, and
+    PrimeEndings/Verify.lean (252 explicitly listed public declarations, zero
+    sorry outside Challenge.lean, zero native_decide, standard axioms only),
+    and PrimeEndings/Sanity.lean (3 hypothesis-satisfiability witnesses, 12
+    affirmative checks, 13 negative checks, plus 1 local instance; 29
+    kernel-audited entries). Independent Palomar Comparator verification and
+    automated editorial review take place in the Palomar submission pipeline
+    after submission. An automated statement-fidelity assessment recorded in
+    PrimeEndings/fidelity.json maps 4 of 4 formal Lean theorem statements and
+    10 of 10 specification definitions against their informal mathematical
+    statements, together with all 6 footgun signoffs. No human mathematician
+    has yet refereed the proof.
+
+alignment:
+  namespace: "PrimeEndings"
+  theorems:
+    - name: "ends_mutual"
+      informal: >-
+        For prime p >= 13 and a valid symmetric connection set S on ZMod p with
+        weight S > 2, the iterated metamour orbit reaches a complementary
+        diameter-2 oscillating pair (G, G^c) within 3 * (p / 2 - weight S) + 2
+        steps.
+    - name: "trichotomy"
+      informal: >-
+        Complete dynamical trichotomy for prime-order circulants with p >= 13:
+        empty basin iff S is empty or full; generating opposite-pair cycle basin
+        iff Pair S or Pair (other S) with doubling from index <= 1; otherwise
+        reaches a complementary diameter-2 oscillating pair within the explicit
+        transient bound.
+    - name: "labelled_count"
+      informal: >-
+        For prime p >= 13, there exist exactly p - 1 distinct labelled circulant
+        starting graphs on ZMod p whose metamour orbits reach a generating
+        opposite-pair cycle.
+    - name: "exception"
+      informal: >-
+        At p = 11, the labelled circulant Cay(ZMod 11, {1, -1, 2, -2}) has
+        minimal period 5 under the metamour (2-distance) operator.
