@@ -34,9 +34,9 @@ sources:
   - title: "Endings of the 2-Distance Map on Circulants of Prime Order"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/endings-of-the-2-distance-map-on-circulants-of-p"
+    id: "https://doi.org/10.5281/zenodo.25389027"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/endings-of-the-2-distance-map-on-circulants-of-p"
+    location: "https://doi.org/10.5281/zenodo.25389027"
     relationship: other
     author_endorsement: participated
     note: >-
@@ -53,6 +53,7 @@ sources:
       prime-order trichotomy (no external publication order is implied between
       these companion formalizations). Generated and checked by AI systems. No
       human mathematician has yet refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/endings-of-the-2-distance-map-on-circulants-of-p.
   - title: "Finiteness at each odd metamour period"
     authors:
       - "Myeongjin Kang"

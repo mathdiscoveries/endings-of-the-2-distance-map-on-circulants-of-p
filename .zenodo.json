@@ -25,6 +25,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25389027",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/endings-of-the-2-distance-map-on-circulants-of-p",
       "relation": "isSupplementTo",
       "scheme": "url"
