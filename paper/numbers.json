@@ -1,0 +1,159 @@
+{
+  "checks": [
+    {
+      "detail": "got \"('cycle', 0) ('mutual', 2) ('other', 5)\"",
+      "name": "witness_box_output",
+      "ok": true
+    },
+    {
+      "detail": "2880 graphs verified",
+      "name": "bfs_all_theorems",
+      "ok": true
+    },
+    {
+      "detail": "19264 graphs, max_j=4, min_slack=2",
+      "name": "exhaustive_bitmask_exact",
+      "ok": true
+    },
+    {
+      "detail": "p=11 period 5 (diam 3) and p=13 j=2 verified",
+      "name": "exception_and_p13_example",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "p_bfs_max",
+      "note": "input_param: max prime in direct BFS graph check",
+      "raw": "23"
+    },
+    {
+      "key": "p_exhaust_max",
+      "note": "input_param: max prime in exhaustive bitmask check",
+      "raw": "29"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "prime_endings_table": "13 & 64 & 2 & 12 & 50 & 3 & 2 \\\\\n17 & 256 & 2 & 16 & 238 & 4 & 2 \\\\\n19 & 512 & 2 & 18 & 492 & 4 & 3 \\\\\n23 & 2{,}048 & 2 & 22 & 2{,}024 & 4 & 3 \\\\\n29 & 16{,}384 & 2 & 28 & 16{,}354 & 4 & 2 \\\\"
+  },
+  "values": {
+    "bfs_graphs_total": {
+      "auxiliary": false,
+      "key": "bfs_graphs_total",
+      "note": "all valid circulant graphs checked by direct BFS for p in {13,17,19,23}",
+      "ratio": null,
+      "raw": "2880",
+      "tex": "2880",
+      "word": "two thousand eight hundred eighty"
+    },
+    "bfs_mutual_total": {
+      "auxiliary": false,
+      "key": "bfs_mutual_total",
+      "note": "BFS-checked graphs reaching diameter-2 complementary pairs",
+      "ratio": null,
+      "raw": "2804",
+      "tex": "2804",
+      "word": "two thousand eight hundred four"
+    },
+    "exc_diam": {
+      "auxiliary": false,
+      "key": "exc_diam",
+      "note": "BFS-computed graph diameter of all five graphs in the p=11 period-5 orbit",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "exhaust_cycle_total": {
+      "auxiliary": false,
+      "key": "exhaust_cycle_total",
+      "note": "total cycle-basin graphs across primes 13 <= p <= 29",
+      "ratio": null,
+      "raw": "96",
+      "tex": "96",
+      "word": "ninety-six"
+    },
+    "exhaust_empty_total": {
+      "auxiliary": false,
+      "key": "exhaust_empty_total",
+      "note": "total empty-basin graphs across primes 13 <= p <= 29",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "exhaust_graphs_total": {
+      "auxiliary": false,
+      "key": "exhaust_graphs_total",
+      "note": "all valid circulant graphs checked for primes 13 <= p <= 29",
+      "ratio": null,
+      "raw": "19264",
+      "tex": "19{,}264",
+      "word": "nineteen thousand two hundred sixty-four"
+    },
+    "exhaust_max_transient": {
+      "auxiliary": false,
+      "key": "exhaust_max_transient",
+      "note": "largest first-arrival index j observed across primes 13 <= p <= 29",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "exhaust_min_slack": {
+      "auxiliary": false,
+      "key": "exhaust_min_slack",
+      "note": "smallest slack (bound - j) observed across primes 13 <= p <= 29",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "exhaust_mutual_total": {
+      "auxiliary": false,
+      "key": "exhaust_mutual_total",
+      "note": "total mutual diameter-2 attractor graphs across primes 13 <= p <= 29",
+      "ratio": null,
+      "raw": "19158",
+      "tex": "19{,}158",
+      "word": "nineteen thousand one hundred fifty-eight"
+    },
+    "main_claims": {
+      "auxiliary": false,
+      "key": "main_claims",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "main_lean": {
+      "auxiliary": false,
+      "key": "main_lean",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "p_bfs_max": {
+      "auxiliary": false,
+      "key": "p_bfs_max",
+      "note": "input_param: max prime in direct BFS graph check",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "p_exhaust_max": {
+      "auxiliary": false,
+      "key": "p_exhaust_max",
+      "note": "input_param: max prime in exhaustive bitmask check",
+      "ratio": null,
+      "raw": "29",
+      "tex": "29",
+      "word": "twenty-nine"
+    }
+  }
+}

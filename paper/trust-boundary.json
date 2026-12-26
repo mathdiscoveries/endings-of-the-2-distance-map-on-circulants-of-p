@@ -1,0 +1,709 @@
+{
+  "schema_version": 2,
+  "paper_title": "Endings of the 2-Distance Map on Circulant Graphs of Prime Order",
+  "human_referee_status": "pending",
+  "lean": {
+    "enabled": true,
+    "leandir": "lean",
+    "target": "PrimeEndings",
+    "root_module": "PrimeEndings.Verify",
+    "verify_file": "PrimeEndings/Verify.lean",
+    "axioms_out": "PrimeEndings/axioms.out",
+    "receipt_json": "PrimeEndings/receipt.json",
+    "allow_native_decide": false,
+    "allow_partial_in_helpers": false,
+    "require_full_verify_coverage": false,
+    "closure_hashes": {
+      "PrimeEndings.lean": "7b163da4e112dc32edefa6768bcd65a855d629b6ef5978fd406b3d4a0cc53188",
+      "PrimeEndings/Defs.lean": "7e983c66a276efab160e9ece394699d849936f925cbaa8bc042a107c241b71ff",
+      "PrimeEndings/Proof.lean": "f50268c537747ba8b8d75e58c9346ec43f2a8ce1b1b2e36c6c5c0aaa98de7554",
+      "PrimeEndings/Verify.lean": "b113e3efdcc3646abfaf11781d24754b1caeb87ba291e2d9c32f695dd22f6df5"
+    },
+    "closure_code_signatures": {
+      "PrimeEndings.lean": {
+        "code_sha256": "3fcda4f9e66912fc8127c2eaaad92c5e466ebc68eeb6d336a45ec941e84cc832",
+        "code_lines": 3,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "PrimeEndings/Defs.lean": {
+        "code_sha256": "85e9fca85bc126772ff0bcee2677be6fddd00fbe35f5a398ce9f5472a94ef6ad",
+        "code_lines": 43,
+        "doc_slots": [
+          [
+            10,
+            false,
+            "mod_doc"
+          ],
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            16,
+            false,
+            "decl_doc"
+          ],
+          [
+            24,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            28,
+            false,
+            "decl_doc"
+          ],
+          [
+            30,
+            false,
+            "decl_doc"
+          ],
+          [
+            32,
+            false,
+            "decl_doc"
+          ],
+          [
+            34,
+            false,
+            "decl_doc"
+          ],
+          [
+            36,
+            false,
+            "decl_doc"
+          ],
+          [
+            38,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "PrimeEndings/Proof.lean": {
+        "code_sha256": "a40a3c11dafea67f7679ed33f3bea9f02c87de5ddf6cedc69009d88c7625e739",
+        "code_lines": 3393,
+        "doc_slots": [
+          [
+            42,
+            false,
+            "mod_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            46,
+            false,
+            "decl_doc"
+          ],
+          [
+            48,
+            false,
+            "decl_doc"
+          ],
+          [
+            53,
+            false,
+            "mod_doc"
+          ],
+          [
+            83,
+            false,
+            "decl_doc"
+          ],
+          [
+            87,
+            false,
+            "decl_doc"
+          ],
+          [
+            107,
+            false,
+            "decl_doc"
+          ],
+          [
+            121,
+            false,
+            "decl_doc"
+          ],
+          [
+            152,
+            false,
+            "decl_doc"
+          ],
+          [
+            175,
+            false,
+            "decl_doc"
+          ],
+          [
+            194,
+            false,
+            "decl_doc"
+          ],
+          [
+            205,
+            false,
+            "decl_doc"
+          ],
+          [
+            234,
+            false,
+            "decl_doc"
+          ],
+          [
+            247,
+            false,
+            "mod_doc"
+          ],
+          [
+            259,
+            false,
+            "decl_doc"
+          ],
+          [
+            349,
+            false,
+            "decl_doc"
+          ],
+          [
+            356,
+            false,
+            "decl_doc"
+          ],
+          [
+            374,
+            false,
+            "decl_doc"
+          ],
+          [
+            377,
+            false,
+            "decl_doc"
+          ],
+          [
+            398,
+            false,
+            "decl_doc"
+          ],
+          [
+            431,
+            false,
+            "mod_doc"
+          ],
+          [
+            481,
+            false,
+            "decl_doc"
+          ],
+          [
+            516,
+            false,
+            "decl_doc"
+          ],
+          [
+            523,
+            false,
+            "decl_doc"
+          ],
+          [
+            527,
+            false,
+            "decl_doc"
+          ],
+          [
+            539,
+            false,
+            "mod_doc"
+          ],
+          [
+            542,
+            false,
+            "decl_doc"
+          ],
+          [
+            591,
+            false,
+            "decl_doc"
+          ],
+          [
+            600,
+            false,
+            "mod_doc"
+          ],
+          [
+            622,
+            false,
+            "decl_doc"
+          ],
+          [
+            664,
+            false,
+            "mod_doc"
+          ],
+          [
+            696,
+            false,
+            "decl_doc"
+          ],
+          [
+            721,
+            false,
+            "mod_doc"
+          ],
+          [
+            723,
+            false,
+            "mod_doc"
+          ],
+          [
+            733,
+            false,
+            "decl_doc"
+          ],
+          [
+            746,
+            false,
+            "decl_doc"
+          ],
+          [
+            771,
+            false,
+            "mod_doc"
+          ],
+          [
+            791,
+            false,
+            "mod_doc"
+          ],
+          [
+            801,
+            false,
+            "decl_doc"
+          ],
+          [
+            871,
+            false,
+            "decl_doc"
+          ],
+          [
+            970,
+            false,
+            "decl_doc"
+          ],
+          [
+            995,
+            false,
+            "mod_doc"
+          ],
+          [
+            1074,
+            false,
+            "decl_doc"
+          ],
+          [
+            1118,
+            false,
+            "decl_doc"
+          ],
+          [
+            1202,
+            false,
+            "mod_doc"
+          ],
+          [
+            1315,
+            false,
+            "decl_doc"
+          ],
+          [
+            1612,
+            false,
+            "mod_doc"
+          ],
+          [
+            1731,
+            false,
+            "mod_doc"
+          ],
+          [
+            1832,
+            false,
+            "decl_doc"
+          ],
+          [
+            1868,
+            false,
+            "mod_doc"
+          ],
+          [
+            1874,
+            false,
+            "decl_doc"
+          ],
+          [
+            1875,
+            false,
+            "decl_doc"
+          ],
+          [
+            2013,
+            false,
+            "decl_doc"
+          ],
+          [
+            2026,
+            false,
+            "mod_doc"
+          ],
+          [
+            2086,
+            false,
+            "decl_doc"
+          ],
+          [
+            2272,
+            false,
+            "decl_doc"
+          ],
+          [
+            2382,
+            false,
+            "decl_doc"
+          ],
+          [
+            2470,
+            false,
+            "decl_doc"
+          ],
+          [
+            2645,
+            false,
+            "decl_doc"
+          ],
+          [
+            2718,
+            false,
+            "decl_doc"
+          ],
+          [
+            2762,
+            false,
+            "mod_doc"
+          ],
+          [
+            2847,
+            false,
+            "decl_doc"
+          ],
+          [
+            2892,
+            false,
+            "decl_doc"
+          ],
+          [
+            2922,
+            false,
+            "mod_doc"
+          ],
+          [
+            2984,
+            false,
+            "decl_doc"
+          ],
+          [
+            3018,
+            false,
+            "decl_doc"
+          ],
+          [
+            3103,
+            false,
+            "decl_doc"
+          ],
+          [
+            3121,
+            false,
+            "decl_doc"
+          ],
+          [
+            3302,
+            false,
+            "decl_doc"
+          ],
+          [
+            3361,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "PrimeEndings/Verify.lean": {
+        "code_sha256": "e94a27e3c810c9867c94c45eaaf392408436c47d467600f2e5a65a1aa9d7458f",
+        "code_lines": 254,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      }
+    },
+    "config_hashes": {
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "lake-manifest.json": "5452fa736005d5bbd2298380e18d83a8bfb053635278fc93da726e011b79f3ea",
+      "lakefile_stanzas": "de3e81a4c8a5029891bb6f395f4c33bd7b126edb6ef61d59761e272d43dcb388"
+    },
+    "snapshot_json": "trust-snapshot.json"
+  },
+  "core_definitions": [
+    {
+      "name": "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph",
+      "role": "core",
+      "prose_ref": "Metamour 2-distance graph operator (Section 2)",
+      "note": "SimpleGraph.fromRel (fun x y => G.edist x y = 2): exact distance-2 graph on same vertices."
+    },
+    {
+      "name": "OddCirculant.Sym",
+      "role": "core",
+      "prose_ref": "Negation-symmetric subset S = -S (Section 2)",
+      "note": "∀ x ∈ A, -x ∈ A in an additive commutative group."
+    },
+    {
+      "name": "PrimeEndings.Valid",
+      "role": "core",
+      "prose_ref": "Valid connection set on Z/pZ (Section 2)",
+      "note": "0 ∉ S ∧ OddCirculant.Sym S (includes empty set and full nonzero set)."
+    },
+    {
+      "name": "PrimeEndings.other",
+      "role": "core",
+      "prose_ref": "Nonzero complement S* (Section 2)",
+      "note": "univ \\ insert 0 S; graph (other S) = (graph S)ᶜ for valid S."
+    },
+    {
+      "name": "PrimeEndings.weight",
+      "role": "core",
+      "prose_ref": "Weight of connection set (Section 2)",
+      "note": "Smaller of degree and codegree at a vertex of Cay(Z/pZ, S)."
+    },
+    {
+      "name": "PrimeEndings.Pair",
+      "role": "core",
+      "prose_ref": "Generating opposite pair {a, -a} (Section 2)",
+      "note": "∃ a ≠ 0, S = {a, -a}."
+    },
+    {
+      "name": "PrimeEndings.graph",
+      "role": "core",
+      "prose_ref": "Labelled circulant graph (Section 2)",
+      "note": "SimpleGraph.circulantGraph (S : Set (ZMod p))."
+    },
+    {
+      "name": "PrimeEndings.ReachesEmpty",
+      "role": "core",
+      "prose_ref": "Empty-graph basin (Section 2)",
+      "note": "∃ j, metamourGraph^[j] (graph S) = ⊥."
+    },
+    {
+      "name": "PrimeEndings.ReachesCycle",
+      "role": "core",
+      "prose_ref": "Opposite-pair cycle basin (Section 2)",
+      "note": "∃ j a, a ≠ 0 ∧ metamourGraph^[j] (graph S) = graph {a, -a}."
+    },
+    {
+      "name": "PrimeEndings.Doubles",
+      "role": "core",
+      "prose_ref": "Doubling orbit from step 0 or 1 (Section 2)",
+      "note": "∃ j ≤ 1, ∃ a ≠ 0, ∀ k, M^[k+j] (graph S) = graph {2^k a, -(2^k a)}."
+    }
+  ],
+  "sanity_witnesses": [],
+  "theorem_signatures": [
+    {
+      "claim_id": "thm_trichotomy",
+      "decl": "PrimeEndings.trichotomy",
+      "applicability": "instantiable",
+      "assumptions_plain": "p >= 13 is prime and S is a valid negation-symmetric subset of (Z/pZ) \\ {0}.",
+      "witness_status": "verified",
+      "witness_decl": "PrimeEndings.Sanity.trichotomy_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_ends_mutual",
+      "decl": "PrimeEndings.ends_mutual",
+      "applicability": "instantiable",
+      "assumptions_plain": "p >= 13 is prime, S is a valid symmetric subset of (Z/pZ) \\ {0}, and weight S > 2.",
+      "witness_status": "verified",
+      "witness_decl": "PrimeEndings.Sanity.ends_mutual_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_labelled_count",
+      "decl": "PrimeEndings.labelled_count",
+      "applicability": "instantiable",
+      "assumptions_plain": "p >= 13 is prime.",
+      "witness_status": "verified",
+      "witness_decl": "PrimeEndings.Sanity.labelled_count_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_exception",
+      "decl": "PrimeEndings.exception",
+      "applicability": "unconditional",
+      "assumptions_plain": "None: closed concrete statement at p = 11 and S = {1, -1, 2, -2}.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    }
+  ],
+  "type_trap_audit": [
+    {
+      "decl": "PrimeEndings.ends_mutual",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "floor division floor(p/2)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Natural-number division p / 2 is exact floor division floor(p/2) = (p - 1)/2 for odd prime p >= 13, matching the manuscript bound."
+    },
+    {
+      "decl": "PrimeEndings.ends_mutual",
+      "trap": "nat_sub",
+      "operand_key": "- weight S",
+      "guarded_obligation": "weight S <= p / 2",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "For valid S, the cardinalities of S and its nonzero complement sum to p - 1, so w(S) <= (p - 1)/2 = floor(p/2) and natural-number subtraction never truncates."
+    },
+    {
+      "decl": "PrimeEndings.trichotomy",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "floor division floor(p/2)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Natural-number division p / 2 is exact floor division floor(p/2) = (p - 1)/2 for odd prime p >= 13, matching the manuscript bound."
+    },
+    {
+      "decl": "PrimeEndings.trichotomy",
+      "trap": "nat_sub",
+      "operand_key": "- weight S",
+      "guarded_obligation": "weight S <= p / 2",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Valid S implies w(S) <= (p - 1)/2 = floor(p/2), so natural-number subtraction is exact."
+    },
+    {
+      "decl": "PrimeEndings.labelled_count",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "1 <= p",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Hypothesis 13 <= p ensures p - 1 >= 12 is ordinary subtraction."
+    },
+    {
+      "decl": "PrimeEndings.height",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "floor division floor(p/2)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Internal helper proving w(S) <= floor(p/2) because the cardinalities of S and its nonzero complement sum to p - 1; natural-number floor division is exact."
+    },
+    {
+      "decl": "PrimeEndings.limit_aux",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "floor division floor(p/2)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Internal induction helper with hypothesis floor(p/2) <= w(S) + r; natural-number floor division matches the floor(p/2) upper bound on weight."
+    },
+    {
+      "decl": "PrimeEndings.limit",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "floor division floor(p/2)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Internal helper giving the bound 3(floor(p/2) - w(S)) + 2; natural-number floor division matches floor(p/2) = (p - 1)/2 for odd prime p >= 13."
+    }
+  ],
+  "external_artifacts": [],
+  "claims": [
+    {
+      "id": "thm_trichotomy",
+      "tex_label": "thm:trichotomy",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every prime p >= 13 and every valid symmetric subset S of (Z/pZ) \\ {0}: the orbit reaches the empty graph iff S is empty or full; it reaches a generating opposite-pair cycle iff S or its nonzero complement is {a, -a} (in which case it doubles from step 0 or 1); otherwise it reaches a distinct complementary diameter-2 oscillating pair (G, G^c) within 3*(floor(p/2) - w(S)) + 2 steps.",
+      "tier": "lean_kernel",
+      "lean_decl": "PrimeEndings.trichotomy",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_ends_mutual",
+      "tex_label": "thm:ends-mutual",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every prime p >= 13 and every valid symmetric subset S of (Z/pZ) \\ {0} with weight w(S) > 2, the metamour orbit reaches a distinct complementary diameter-2 oscillating pair (G, G^c) within 3*(floor(p/2) - w(S)) + 2 steps.",
+      "tier": "lean_kernel",
+      "lean_decl": "PrimeEndings.ends_mutual",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_labelled_count",
+      "tex_label": "thm:labelled-count",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every prime p >= 13, there are precisely p - 1 distinct labelled circulant starting graphs on Z/pZ whose metamour orbits reach a generating opposite-pair cycle.",
+      "tier": "lean_kernel",
+      "lean_decl": "PrimeEndings.labelled_count",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_exception",
+      "tex_label": "thm:exception",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "At p = 11, the labelled circulant graph Cay(Z/11Z, {1, -1, 2, -2}) has minimal labelled metamour period 5.",
+      "tier": "lean_kernel",
+      "lean_decl": "PrimeEndings.exception",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; no extra hypotheses.",
+      "artifact_ids": []
+    }
+  ]
+}
