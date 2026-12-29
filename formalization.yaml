@@ -35,9 +35,9 @@ sources:
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25389027"
-    type: original-proof
+    type: paper
     location: "https://doi.org/10.5281/zenodo.25389027"
-    relationship: other
+    relationship: formalizes
     author_endorsement: participated
     note: >-
       Archive record for this standalone Lean 4 + Mathlib (v4.35.0)
@@ -124,9 +124,7 @@ sources:
     location: "Discrete Appl. Math. 324 (2023), 181-218, doi:10.1016/j.dam.2022.09.020"
     relationship: background
     author_endorsement: n/a
-    note: >-
-      Background reference introducing the metamour graph terminology for the
-      2-distance graph and studying graphs with regular 2-distance graphs.
+    note: "Background reference introducing the metamour graph terminology for the 2-distance graph and studying graphs with regular 2-distance graphs. Published/alternate record: arXiv:2005.14121."
   - title: "Self 2-distance graphs"
     authors:
       - "A. Azimi"
@@ -136,9 +134,7 @@ sources:
     location: "Canad. Math. Bull. 60 (2017), no. 1, 26-42, doi:10.4153/CMB-2016-071-6"
     relationship: background
     author_endorsement: n/a
-    note: >-
-      Background reference on self 2-distance graphs (graphs isomorphic to
-      their own 2-distance graph).
+    note: "Background reference on self 2-distance graphs (graphs isomorphic to their own 2-distance graph). Published/alternate record: arXiv:1510.03598."
   - title: "Some additive applications of the isoperimetric approach"
     authors:
       - "Yahya Ould Hamidoune"
@@ -163,6 +159,69 @@ sources:
     note: >-
       Background reference initiating periodicity questions for the 2-distance
       graph operator and noting period-2 complementary diameter-2 graphs.
+  - title: "Characterizing $2$-Distance Graphs and Solving the Equations $T_2(X)=kP_2$ or $K_m \\cup K_n$"
+    authors:
+      - "Ramuel P. Ching"
+      - "I. J. L. Garces"
+    id: "arXiv:1510.00924"
+    type: paper
+    location: "https://arxiv.org/abs/1510.00924"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Characterizing and recognizing exact-distance squares of graphs"
+    authors:
+      - "Yandong Bai"
+      - "Pedro P. Cortés"
+      - "Reza Naserasr"
+      - "Daniel A. Quiroz"
+    id: "arXiv:2211.02699"
+    type: paper
+    location: "https://arxiv.org/abs/2211.02699"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Connectivity of 2-distance graphs"
+    authors:
+      - "S. H. Jafari"
+      - "S. R. Musawi"
+    id: "arXiv:2306.15301"
+    type: paper
+    location: "https://arxiv.org/abs/2306.15301"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Diameter of 2-distance graphs"
+    authors:
+      - "S. H. Jafari"
+      - "S. R. Musawi"
+    id: "arXiv:2403.07646"
+    type: paper
+    location: "https://arxiv.org/abs/2403.07646"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Diameter Constraints in 2-distance Graphs"
+    authors:
+      - "Oleksiy Al-saadi"
+      - "Joseph Natal"
+    id: "arXiv:2501.01575"
+    type: paper
+    location: "https://arxiv.org/abs/2501.01575"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On the Periodicity of k-distance Graphs"
+    authors:
+      - "Gregory Demo"
+      - "David Lund"
+      - "Oleksiy Al-saadi"
+    id: "arXiv:2606.25493"
+    type: paper
+    location: "https://arxiv.org/abs/2606.25493"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 

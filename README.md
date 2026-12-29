@@ -56,4 +56,13 @@ Axiom verification (`PrimeEndings/Verify.lean`) and definition/hypothesis checks
 
 Apache-2.0 (`LICENSE`).
 
+## Prior Work and Antecedents
+
+- Ramuel P. Ching, I. J. L. Garces, "Characterizing $2$-Distance Graphs and Solving the Equations $T_2(X)=kP_2$ or $K_m \cup K_n$" ([arXiv:1510.00924](https://arxiv.org/abs/1510.00924)).
+- Yandong Bai, Pedro P. Cortés, Reza Naserasr, Daniel A. Quiroz, "Characterizing and recognizing exact-distance squares of graphs" ([arXiv:2211.02699](https://arxiv.org/abs/2211.02699)).
+- S. H. Jafari, S. R. Musawi, "Connectivity of 2-distance graphs" ([arXiv:2306.15301](https://arxiv.org/abs/2306.15301)).
+- S. H. Jafari, S. R. Musawi, "Diameter of 2-distance graphs" ([arXiv:2403.07646](https://arxiv.org/abs/2403.07646)).
+- Oleksiy Al-saadi, Joseph Natal, "Diameter Constraints in 2-distance Graphs" ([arXiv:2501.01575](https://arxiv.org/abs/2501.01575)).
+- Gregory Demo, David Lund, Oleksiy Al-saadi, "On the Periodicity of k-distance Graphs" ([arXiv:2606.25493](https://arxiv.org/abs/2606.25493)).
+
 Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
